@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Блок 1 */
+.section-main {
+  background-color: #556b2f;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.section-main-logo {
+  width: 120px;
+}
+
+.section-main-title {
+  font-family: 'Lora', serif;
+  color: #ffffff;
+  font-size: 55px;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.section-main-subtitle {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.section-main-button {
+  background-color: #8fbc8f;
+  border: none;
+  border-radius: 25px;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 12px 30px;
+  cursor: pointer;
+}
+
+/* Блок 2 */
+.second-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.second-section-info {
+  max-width: 700px;
+}
+
+.section-subtitle {
+  color: #8fbc8f;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: 'Lora', serif;
+  color: #556b2f;
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  color: #666666;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Блок 3 */
+.third-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f5f5;
+  padding: 80px 20px;
+}
+
+.third-section-books {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.third-section-book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px 20px;
+}
+
+.book-img {
+  height: 200px;
+}
+
+.book-title {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  color: #556b2f;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.book-author {
+  margin: 5px 0;
+  color: #666666;
+  font-size: 16px;
+}
+
+.book-price {
+  margin: 0;
+  color: #8fbc8f;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Футер */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #2f4f4f;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.footer-title {
+  color: #ffffff;
+}
+
+.footer-text {
+  width: 600px;
+  max-width: 90%;
+  color: #8fbc8f;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.footer-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-title {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.form-input {
+  width: 400px;
+  max-width: 80vw;
+  height: 40px;
+  padding: 0 15px;
+  background-color: #2f4f4f;
+  border: 1px solid #ffffff;
+  border-radius: 25px;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.footer-button {
+  margin-top: 30px;
+  padding: 12px 35px;
+  background-color: #8fbc8f;
+  border: none;
+  border-radius: 25px;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
